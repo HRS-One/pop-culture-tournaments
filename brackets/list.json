@@ -14,16 +14,11 @@
  },
  {
   "id": "sports-movies",
-  "title": "Sports Movies ('86–'19)",
+  "title": "Greatest Sports Movies",
   "color": "#1d4ed8",
   "entrants": 32,
-  "regions": [
-   "Football",
-   "Baseball",
-   "Basketball",
-   "Boxing"
-  ],
-  "v": 2
+  "regions": [],
+  "v": 3
  },
  {
   "id": "pixar",

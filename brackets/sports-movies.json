@@ -1,218 +1,203 @@
 {
  "id": "sports-movies",
- "title": "Sports Movies ('86–'19)",
+ "title": "Greatest Sports Movies",
  "color": "#1d4ed8",
- "v": 2,
+ "v": 3,
  "regions": [
   {
-   "name": "Football",
+   "name": "",
    "entrants": [
     {
      "seed": 1,
-     "name": "The Blind Side",
-     "sub": "2009",
-     "stats": "RT 66% · Metacritic 53 · CinemaScore A+ · $309M box office"
+     "name": "Rocky",
+     "sub": "1976",
+     "stats": "RT 95% · Metacritic 70 · $225M box office"
     },
     {
      "seed": 2,
-     "name": "Remember the Titans",
-     "sub": "2000",
-     "stats": "RT 72% · Metacritic 48 · CinemaScore A+ · $137M box office"
+     "name": "Ford v Ferrari",
+     "sub": "2019",
+     "stats": "RT 92% · Metacritic 81 · CinemaScore A+ · $226M box office"
     },
     {
      "seed": 3,
-     "name": "Rudy",
-     "sub": "1993",
-     "stats": "RT 81% · Metacritic 71 · CinemaScore A · $33M box office"
-    },
-    {
-     "seed": 4,
-     "name": "Friday Night Lights",
-     "sub": "2004",
-     "stats": "RT 82% · Metacritic 70 · CinemaScore B+ · $62M box office"
-    },
-    {
-     "seed": 5,
-     "name": "The Waterboy",
-     "sub": "1998",
-     "stats": "RT 33% · Metacritic 41 · CinemaScore A− · $190M box office"
-    },
-    {
-     "seed": 6,
-     "name": "Any Given Sunday",
-     "sub": "1999",
-     "stats": "RT 51% · Metacritic 52 · CinemaScore B− · $100M box office"
-    },
-    {
-     "seed": 7,
-     "name": "We Are Marshall",
-     "sub": "2006",
-     "stats": "RT 48% · Metacritic 53 · CinemaScore A− · $44M box office"
-    },
-    {
-     "seed": 8,
-     "name": "Varsity Blues",
-     "sub": "1999",
-     "stats": "RT 47% · Metacritic 50 · CinemaScore B+ · $54M box office"
-    }
-   ]
-  },
-  {
-   "name": "Baseball",
-   "entrants": [
-    {
-     "seed": 1,
-     "name": "Moneyball",
-     "sub": "2011",
-     "stats": "RT 94% · Metacritic 87 · CinemaScore A · $110M box office"
-    },
-    {
-     "seed": 2,
-     "name": "Field of Dreams",
-     "sub": "1989",
-     "stats": "RT 88% · Metacritic 57 · CinemaScore A · $84M box office"
-    },
-    {
-     "seed": 3,
-     "name": "A League of Their Own",
-     "sub": "1992",
-     "stats": "RT 82% · Metacritic 69 · CinemaScore A− · $132M box office"
-    },
-    {
-     "seed": 4,
-     "name": "The Rookie",
-     "sub": "2002",
-     "stats": "RT 84% · Metacritic 72 · CinemaScore A · $81M box office"
-    },
-    {
-     "seed": 5,
-     "name": "42",
-     "sub": "2013",
-     "stats": "RT 81% · Metacritic 62 · CinemaScore A+ · $98M box office"
-    },
-    {
-     "seed": 6,
-     "name": "Major League",
-     "sub": "1989",
-     "stats": "RT 83% · Metacritic 62 · CinemaScore A− · $75M box office"
-    },
-    {
-     "seed": 7,
-     "name": "Angels in the Outfield",
-     "sub": "1994",
-     "stats": "RT 31% · Metacritic 44 · CinemaScore A · $50M box office"
-    },
-    {
-     "seed": 8,
-     "name": "The Sandlot",
-     "sub": "1993",
-     "stats": "RT 66% · Metacritic 55 · CinemaScore B+ · $34M box office"
-    }
-   ]
-  },
-  {
-   "name": "Basketball",
-   "entrants": [
-    {
-     "seed": 1,
-     "name": "Hoosiers",
-     "sub": "1986",
-     "stats": "RT 85% · Metacritic 76 · CinemaScore A · $29M box office"
-    },
-    {
-     "seed": 2,
-     "name": "White Men Can't Jump",
-     "sub": "1992",
-     "stats": "RT 75% · Metacritic 65 · $91M box office"
-    },
-    {
-     "seed": 3,
-     "name": "Coach Carter",
-     "sub": "2005",
-     "stats": "RT 64% · Metacritic 57 · CinemaScore A · $77M box office"
-    },
-    {
-     "seed": 4,
-     "name": "Love & Basketball",
-     "sub": "2000",
-     "stats": "RT 85% · Metacritic 70 · CinemaScore A · $28M box office"
-    },
-    {
-     "seed": 5,
-     "name": "Glory Road",
-     "sub": "2006",
-     "stats": "RT 55% · Metacritic 58 · CinemaScore A · $43M box office"
-    },
-    {
-     "seed": 6,
-     "name": "Space Jam",
-     "sub": "1996",
-     "stats": "RT 46% · Metacritic 57 · CinemaScore A− · $250M box office"
-    },
-    {
-     "seed": 7,
-     "name": "He Got Game",
-     "sub": "1998",
-     "stats": "RT 80% · Metacritic 64 · CinemaScore B+ · $22M box office"
-    },
-    {
-     "seed": 8,
-     "name": "Above the Rim",
-     "sub": "1994",
-     "stats": "RT 50% · $16M box office"
-    }
-   ]
-  },
-  {
-   "name": "Boxing",
-   "entrants": [
-    {
-     "seed": 1,
      "name": "Million Dollar Baby",
      "sub": "2004",
      "stats": "RT 90% · Metacritic 86 · CinemaScore A · $217M box office"
     },
     {
-     "seed": 2,
+     "seed": 4,
+     "name": "Jerry Maguire",
+     "sub": "1996",
+     "stats": "RT 86% · Metacritic 77 · CinemaScore A · $274M box office"
+    },
+    {
+     "seed": 5,
      "name": "Creed",
      "sub": "2015",
      "stats": "RT 95% · Metacritic 82 · CinemaScore A · $174M box office"
     },
     {
-     "seed": 3,
+     "seed": 6,
+     "name": "F1",
+     "sub": "2025",
+     "stats": "RT 82% · Metacritic 68 · CinemaScore A · $634M box office"
+    },
+    {
+     "seed": 7,
+     "name": "Moneyball",
+     "sub": "2011",
+     "stats": "RT 94% · Metacritic 87 · CinemaScore A · $110M box office"
+    },
+    {
+     "seed": 8,
      "name": "Cinderella Man",
      "sub": "2005",
      "stats": "RT 80% · Metacritic 69 · CinemaScore A+ · $108M box office"
     },
     {
-     "seed": 4,
-     "name": "The Fighter",
-     "sub": "2010",
-     "stats": "RT 91% · Metacritic 79 · CinemaScore A− · $129M box office"
+     "seed": 9,
+     "name": "Raging Bull",
+     "sub": "1980",
+     "stats": "RT 92% · Metacritic 90 · CinemaScore A · $23M box office"
     },
     {
-     "seed": 5,
-     "name": "Rocky Balboa",
-     "sub": "2006",
-     "stats": "RT 78% · Metacritic 63 · CinemaScore B+ · $156M box office"
+     "seed": 10,
+     "name": "The Karate Kid",
+     "sub": "1984",
+     "stats": "RT 81% · Metacritic 61 · CinemaScore A · $131M box office"
     },
     {
-     "seed": 6,
+     "seed": 11,
+     "name": "Remember the Titans",
+     "sub": "2000",
+     "stats": "RT 72% · Metacritic 48 · CinemaScore A+ · $137M box office"
+    },
+    {
+     "seed": 12,
+     "name": "Cool Runnings",
+     "sub": "1993",
+     "stats": "RT 76% · Metacritic 60 · CinemaScore A · $155M box office"
+    },
+    {
+     "seed": 13,
+     "name": "Field of Dreams",
+     "sub": "1989",
+     "stats": "RT 88% · Metacritic 57 · CinemaScore A · $84M box office"
+    },
+    {
+     "seed": 14,
+     "name": "A League of Their Own",
+     "sub": "1992",
+     "stats": "RT 82% · Metacritic 69 · CinemaScore A− · $132M box office"
+    },
+    {
+     "seed": 15,
+     "name": "Hoosiers",
+     "sub": "1986",
+     "stats": "RT 85% · Metacritic 76 · CinemaScore A · $29M box office"
+    },
+    {
+     "seed": 16,
+     "name": "Miracle",
+     "sub": "2004",
+     "stats": "RT 80% · Metacritic 68 · CinemaScore A · $64M box office"
+    },
+    {
+     "seed": 17,
+     "name": "White Men Can't Jump",
+     "sub": "1992",
+     "stats": "RT 75% · Metacritic 65 · $91M box office"
+    },
+    {
+     "seed": 18,
+     "name": "Love & Basketball",
+     "sub": "2000",
+     "stats": "RT 85% · Metacritic 70 · CinemaScore A · $28M box office"
+    },
+    {
+     "seed": 19,
+     "name": "Bull Durham",
+     "sub": "1988",
+     "stats": "RT 97% · Metacritic 73 · CinemaScore B+ · $51M box office"
+    },
+    {
+     "seed": 20,
+     "name": "Rudy",
+     "sub": "1993",
+     "stats": "RT 81% · Metacritic 71 · CinemaScore A · $33M box office"
+    },
+    {
+     "seed": 21,
+     "name": "The Natural",
+     "sub": "1984",
+     "stats": "RT 83% · Metacritic 61 · $48M box office"
+    },
+    {
+     "seed": 22,
+     "name": "Caddyshack",
+     "sub": "1980",
+     "stats": "RT 73% · Metacritic 48 · $60M box office"
+    },
+    {
+     "seed": 23,
+     "name": "Major League",
+     "sub": "1989",
+     "stats": "RT 83% · Metacritic 62 · CinemaScore A− · $75M box office"
+    },
+    {
+     "seed": 24,
+     "name": "Space Jam",
+     "sub": "1996",
+     "stats": "RT 46% · Metacritic 57 · CinemaScore A− · $250M box office"
+    },
+    {
+     "seed": 25,
+     "name": "Coach Carter",
+     "sub": "2005",
+     "stats": "RT 64% · Metacritic 57 · CinemaScore A · $77M box office"
+    },
+    {
+     "seed": 26,
      "name": "Southpaw",
      "sub": "2015",
      "stats": "RT 59% · Metacritic 57 · CinemaScore A · $94M box office"
     },
     {
-     "seed": 7,
-     "name": "Ali",
-     "sub": "2001",
-     "stats": "RT 69% · Metacritic 65 · CinemaScore B+ · $88M box office"
+     "seed": 27,
+     "name": "Secretariat",
+     "sub": "2010",
+     "stats": "RT 64% · Metacritic 61 · CinemaScore A · $60M box office"
     },
     {
-     "seed": 8,
-     "name": "Hands of Stone",
-     "sub": "2016",
-     "stats": "RT 44% · Metacritic 54 · CinemaScore A · $5.0M box office"
+     "seed": 28,
+     "name": "Friday Night Lights",
+     "sub": "2004",
+     "stats": "RT 82% · Metacritic 70 · CinemaScore B+ · $62M box office"
+    },
+    {
+     "seed": 29,
+     "name": "The Mighty Ducks",
+     "sub": "1992",
+     "stats": "RT 27% · Metacritic 46 · CinemaScore A · $51M box office"
+    },
+    {
+     "seed": 30,
+     "name": "He Got Game",
+     "sub": "1998",
+     "stats": "RT 80% · Metacritic 64 · CinemaScore B+ · $22M box office"
+    },
+    {
+     "seed": 31,
+     "name": "The Sandlot",
+     "sub": "1993",
+     "stats": "RT 66% · Metacritic 55 · CinemaScore B+ · $34M box office"
+    },
+    {
+     "seed": 32,
+     "name": "Happy Gilmore",
+     "sub": "1996",
+     "stats": "RT 66% · Metacritic 31 · CinemaScore B+ · $41M box office"
     }
    ]
   }
