@@ -1,0 +1,48 @@
+[
+ {
+  "id": "90s-love-songs",
+  "title": "90s Love Songs",
+  "color": "#e0245e",
+  "entrants": 32,
+  "regions": [
+   "R&B/Soul",
+   "Pop Rock",
+   "Pop",
+   "Country"
+  ]
+ },
+ {
+  "id": "coming-of-age-movies",
+  "title": "Coming of Age Movies",
+  "color": "#7c3aed",
+  "entrants": 32,
+  "regions": [
+   "80s",
+   "90s",
+   "00s",
+   "10s"
+  ],
+  "v": 2
+ },
+ {
+  "id": "sports-movies",
+  "title": "Sports Movies ('86–'19)",
+  "color": "#1d4ed8",
+  "entrants": 32,
+  "regions": [
+   "Football",
+   "Baseball",
+   "Basketball",
+   "Boxing"
+  ],
+  "v": 2
+ },
+ {
+  "id": "pixar",
+  "title": "Pixar Movie Madness",
+  "color": "#ff4b2b",
+  "entrants": 16,
+  "regions": [],
+  "sample": true
+ }
+]

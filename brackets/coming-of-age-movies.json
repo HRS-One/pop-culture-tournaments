@@ -1,0 +1,220 @@
+{
+ "id": "coming-of-age-movies",
+ "title": "Coming of Age Movies",
+ "color": "#7c3aed",
+ "v": 2,
+ "regions": [
+  {
+   "name": "80s",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Stand by Me",
+     "sub": "1986",
+     "stats": "RT 89% · Metacritic 75 · CinemaScore A · $54M box office"
+    },
+    {
+     "seed": 2,
+     "name": "Ferris Bueller's Day Off",
+     "sub": "1986",
+     "stats": "RT 85% · Metacritic 61 · CinemaScore A− · $71M box office"
+    },
+    {
+     "seed": 3,
+     "name": "The Breakfast Club",
+     "sub": "1985",
+     "stats": "RT 87% · Metacritic 66 · $52M box office"
+    },
+    {
+     "seed": 4,
+     "name": "Say Anything...",
+     "sub": "1989",
+     "stats": "RT 98% · Metacritic 86 · CinemaScore B+ · $22M box office"
+    },
+    {
+     "seed": 5,
+     "name": "Sixteen Candles",
+     "sub": "1984",
+     "stats": "RT 81% · Metacritic 61 · $24M box office"
+    },
+    {
+     "seed": 6,
+     "name": "Pretty in Pink",
+     "sub": "1986",
+     "stats": "RT 75% · Metacritic 56 · CinemaScore B+ · $40M box office"
+    },
+    {
+     "seed": 7,
+     "name": "Some Kind of Wonderful",
+     "sub": "1987",
+     "stats": "RT 76% · Metacritic 55 · CinemaScore A− · $18M box office"
+    },
+    {
+     "seed": 8,
+     "name": "Can't Buy Me Love",
+     "sub": "1987",
+     "stats": "RT 50% · $32M box office"
+    }
+   ]
+  },
+  {
+   "name": "90s",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "American Pie",
+     "sub": "1999",
+     "stats": "RT 62% · Metacritic 58 · CinemaScore A− · $236M box office"
+    },
+    {
+     "seed": 2,
+     "name": "Boyz n the Hood",
+     "sub": "1991",
+     "stats": "RT 93% · Metacritic 76 · $58M box office"
+    },
+    {
+     "seed": 3,
+     "name": "Clueless",
+     "sub": "1995",
+     "stats": "RT 82% · Metacritic 73 · CinemaScore B+ · $88M box office"
+    },
+    {
+     "seed": 4,
+     "name": "10 Things I Hate About You",
+     "sub": "1999",
+     "stats": "RT 72% · Metacritic 70 · CinemaScore B+ · $54M box office"
+    },
+    {
+     "seed": 5,
+     "name": "Dazed and Confused",
+     "sub": "1993",
+     "stats": "RT 93% · Metacritic 82 · $8.2M box office"
+    },
+    {
+     "seed": 6,
+     "name": "She's All That",
+     "sub": "1999",
+     "stats": "RT 38% · $103M box office"
+    },
+    {
+     "seed": 7,
+     "name": "Rushmore",
+     "sub": "1998",
+     "stats": "RT 90% · Metacritic 86 · CinemaScore B · $18M box office"
+    },
+    {
+     "seed": 8,
+     "name": "Can't Hardly Wait",
+     "sub": "1998",
+     "stats": "RT 40% · $26M box office"
+    }
+   ]
+  },
+  {
+   "name": "00s",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Juno",
+     "sub": "2007",
+     "stats": "RT 93% · Metacritic 81 · $232M box office"
+    },
+    {
+     "seed": 2,
+     "name": "Superbad",
+     "sub": "2007",
+     "stats": "RT 88% · Metacritic 76 · CinemaScore A− · $171M box office"
+    },
+    {
+     "seed": 3,
+     "name": "Mean Girls",
+     "sub": "2004",
+     "stats": "RT 84% · Metacritic 66 · CinemaScore A− · $130M box office"
+    },
+    {
+     "seed": 4,
+     "name": "Almost Famous",
+     "sub": "2000",
+     "stats": "RT 91% · Metacritic 90 · CinemaScore A− · $47M box office"
+    },
+    {
+     "seed": 5,
+     "name": "17 Again",
+     "sub": "2009",
+     "stats": "RT 57% · Metacritic 48 · CinemaScore A− · $140M box office"
+    },
+    {
+     "seed": 6,
+     "name": "A Cinderella Story",
+     "sub": "2004",
+     "stats": "RT 11% · Metacritic 25 · CinemaScore A− · $70M box office"
+    },
+    {
+     "seed": 7,
+     "name": "Bring It On",
+     "sub": "2000",
+     "stats": "RT 65% · Metacritic 52 · CinemaScore B+ · $90M box office"
+    },
+    {
+     "seed": 8,
+     "name": "Napoleon Dynamite",
+     "sub": "2004",
+     "stats": "RT 72% · Metacritic 64 · $46M box office"
+    }
+   ]
+  },
+  {
+   "name": "10s",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Lady Bird",
+     "sub": "2017",
+     "stats": "RT 99% · Metacritic 93 · $79M box office"
+    },
+    {
+     "seed": 2,
+     "name": "Pitch Perfect",
+     "sub": "2012",
+     "stats": "RT 81% · Metacritic 66 · CinemaScore A · $115M box office"
+    },
+    {
+     "seed": 3,
+     "name": "Easy A",
+     "sub": "2010",
+     "stats": "RT 85% · Metacritic 72 · CinemaScore A− · $75M box office"
+    },
+    {
+     "seed": 4,
+     "name": "The Perks of Being a Wallflower",
+     "sub": "2012",
+     "stats": "RT 85% · Metacritic 67 · CinemaScore A · $33M box office"
+    },
+    {
+     "seed": 5,
+     "name": "The Edge of Seventeen",
+     "sub": "2016",
+     "stats": "RT 94% · Metacritic 77 · CinemaScore A− · $19M box office"
+    },
+    {
+     "seed": 6,
+     "name": "Booksmart",
+     "sub": "2019",
+     "stats": "RT 96% · Metacritic 84 · CinemaScore B+ · $25M box office"
+    },
+    {
+     "seed": 7,
+     "name": "The DUFF",
+     "sub": "2015",
+     "stats": "RT 73% · Metacritic 56 · CinemaScore A− · $44M box office"
+    },
+    {
+     "seed": 8,
+     "name": "Project X",
+     "sub": "2012",
+     "stats": "RT 28% · Metacritic 48 · CinemaScore B · $103M box office"
+    }
+   ]
+  }
+ ]
+}

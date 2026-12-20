@@ -1,0 +1,125 @@
+{
+ "id": "pixar",
+ "title": "Pixar Movie Madness",
+ "color": "#ff4b2b",
+ "sample": true,
+ "regions": [
+  {
+   "name": "",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Toy Story",
+     "sub": "1995",
+     "blurb": "The one that started it all: the first fully computer-animated feature.",
+     "image": ""
+    },
+    {
+     "seed": 2,
+     "name": "Finding Nemo",
+     "sub": "2003",
+     "blurb": "A nervous clownfish dad crosses the whole ocean to find his son.",
+     "image": ""
+    },
+    {
+     "seed": 3,
+     "name": "The Incredibles",
+     "sub": "2004",
+     "blurb": "A family of retired superheroes gets pulled back into action.",
+     "image": ""
+    },
+    {
+     "seed": 4,
+     "name": "Up",
+     "sub": "2009",
+     "blurb": "A widower ties thousands of balloons to his house and takes off.",
+     "image": ""
+    },
+    {
+     "seed": 5,
+     "name": "Inside Out",
+     "sub": "2015",
+     "blurb": "The feelings inside an 11-year-old's head try to steer her through a big move.",
+     "image": ""
+    },
+    {
+     "seed": 6,
+     "name": "WALL-E",
+     "sub": "2008",
+     "blurb": "A lonely trash-compacting robot falls in love and follows her into space.",
+     "image": ""
+    },
+    {
+     "seed": 7,
+     "name": "Coco",
+     "sub": "2017",
+     "blurb": "A boy who dreams of music ends up in the Land of the Dead on Día de Muertos.",
+     "image": ""
+    },
+    {
+     "seed": 8,
+     "name": "Ratatouille",
+     "sub": "2007",
+     "blurb": "A rat with a gifted palate secretly cooks in a Paris kitchen.",
+     "image": ""
+    },
+    {
+     "seed": 9,
+     "name": "Monsters, Inc.",
+     "sub": "2001",
+     "blurb": "Monsters who scare kids for power learn a child isn't so dangerous after all.",
+     "image": ""
+    },
+    {
+     "seed": 10,
+     "name": "Toy Story 3",
+     "sub": "2010",
+     "blurb": "Andy heads to college, and the toys face a daycare and an uncertain future.",
+     "image": ""
+    },
+    {
+     "seed": 11,
+     "name": "Soul",
+     "sub": "2020",
+     "blurb": "A jazz musician's soul gets separated from his body right before his big break.",
+     "image": ""
+    },
+    {
+     "seed": 12,
+     "name": "Cars",
+     "sub": "2006",
+     "blurb": "A hotshot race car gets stranded in a forgotten Route 66 town.",
+     "image": ""
+    },
+    {
+     "seed": 13,
+     "name": "A Bug's Life",
+     "sub": "1998",
+     "blurb": "An inventive ant recruits what he thinks are warriors to fight off grasshoppers.",
+     "image": ""
+    },
+    {
+     "seed": 14,
+     "name": "Brave",
+     "sub": "2012",
+     "blurb": "A Scottish princess defies tradition, and a wish goes badly wrong.",
+     "image": ""
+    },
+    {
+     "seed": 15,
+     "name": "Luca",
+     "sub": "2021",
+     "blurb": "Two sea-monster boys spend a summer passing as humans on the Italian Riviera.",
+     "image": ""
+    },
+    {
+     "seed": 16,
+     "name": "Toy Story 2",
+     "sub": "1999",
+     "blurb": "Woody gets stolen by a collector, and Buzz leads the rescue.",
+     "image": ""
+    }
+   ]
+  }
+ ]
+}

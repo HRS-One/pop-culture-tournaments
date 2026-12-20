@@ -1,0 +1,187 @@
+{
+ "id": "90s-love-songs",
+ "title": "90s Love Songs",
+ "color": "#e0245e",
+ "regions": [
+  {
+   "name": "R&B/Soul",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Nice & Slow",
+     "sub": "Usher"
+    },
+    {
+     "seed": 2,
+     "name": "All My Life",
+     "sub": "K-Ci & JoJo"
+    },
+    {
+     "seed": 3,
+     "name": "I'll Make Love to You",
+     "sub": "Boyz II Men"
+    },
+    {
+     "seed": 4,
+     "name": "Back at One",
+     "sub": "Brian McKnight"
+    },
+    {
+     "seed": 5,
+     "name": "I Swear",
+     "sub": "All-4-One"
+    },
+    {
+     "seed": 6,
+     "name": "Un-Break My Heart",
+     "sub": "Toni Braxton"
+    },
+    {
+     "seed": 7,
+     "name": "Let's Get Married",
+     "sub": "Jagged Edge"
+    },
+    {
+     "seed": 8,
+     "name": "Nobody Knows",
+     "sub": "Tony Rich Project"
+    }
+   ]
+  },
+  {
+   "name": "Pop Rock",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Everything I Do",
+     "sub": "Bryan Adams"
+    },
+    {
+     "seed": 2,
+     "name": "Truly Madly Deeply",
+     "sub": "Savage Garden"
+    },
+    {
+     "seed": 3,
+     "name": "Drops of Jupiter",
+     "sub": "Train"
+    },
+    {
+     "seed": 4,
+     "name": "Iris",
+     "sub": "Goo Goo Dolls"
+    },
+    {
+     "seed": 5,
+     "name": "Wonderwall",
+     "sub": "Oasis"
+    },
+    {
+     "seed": 6,
+     "name": "I'll Be",
+     "sub": "Edwin McCain"
+    },
+    {
+     "seed": 7,
+     "name": "Kiss Me",
+     "sub": "Sixpence None the Richer"
+    },
+    {
+     "seed": 8,
+     "name": "I Don't Want to Miss a Thing",
+     "sub": "Aerosmith"
+    }
+   ]
+  },
+  {
+   "name": "Pop",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Always Be My Baby",
+     "sub": "Mariah Carey"
+    },
+    {
+     "seed": 2,
+     "name": "I Will Always Love You",
+     "sub": "Whitney Houston"
+    },
+    {
+     "seed": 3,
+     "name": "Because You Loved Me",
+     "sub": "Celine Dion"
+    },
+    {
+     "seed": 4,
+     "name": "Dreaming of You",
+     "sub": "Selena"
+    },
+    {
+     "seed": 5,
+     "name": "Purest of Pain",
+     "sub": "Son by Four"
+    },
+    {
+     "seed": 6,
+     "name": "All or Nothing",
+     "sub": "O-Town"
+    },
+    {
+     "seed": 7,
+     "name": "So Into You",
+     "sub": "Tamia"
+    },
+    {
+     "seed": 8,
+     "name": "As Long as You Love Me",
+     "sub": "Backstreet Boys"
+    }
+   ]
+  },
+  {
+   "name": "Country",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "I Cross My Heart",
+     "sub": "George Strait"
+    },
+    {
+     "seed": 2,
+     "name": "I Can Love You Like That",
+     "sub": "John Michael Montgomery"
+    },
+    {
+     "seed": 3,
+     "name": "You're Still the One",
+     "sub": "Shania Twain"
+    },
+    {
+     "seed": 4,
+     "name": "Strawberry Wine",
+     "sub": "Deana Carter"
+    },
+    {
+     "seed": 5,
+     "name": "To Make You Feel My Love",
+     "sub": "Garth Brooks"
+    },
+    {
+     "seed": 6,
+     "name": "How Do I Live",
+     "sub": "LeAnn Rimes"
+    },
+    {
+     "seed": 7,
+     "name": "The Keeper of the Stars",
+     "sub": "Tracy Byrd"
+    },
+    {
+     "seed": 8,
+     "name": "Don't Take the Girl",
+     "sub": "Tim McGraw"
+    }
+   ]
+  }
+ ]
+}
