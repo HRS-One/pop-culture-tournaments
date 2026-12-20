@@ -63,8 +63,8 @@
     },
     {
      "seed": 3,
-     "name": "Drops of Jupiter",
-     "sub": "Train"
+     "name": "More Than Words",
+     "sub": "Extreme"
     },
     {
      "seed": 4,
@@ -123,8 +123,8 @@
     },
     {
      "seed": 6,
-     "name": "All or Nothing",
-     "sub": "O-Town"
+     "name": "Kiss from a Rose",
+     "sub": "Seal"
     },
     {
      "seed": 7,
@@ -183,5 +183,6 @@
     }
    ]
   }
- ]
+ ],
+ "v": 2
 }
