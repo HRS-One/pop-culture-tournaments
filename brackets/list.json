@@ -1,18 +1,5 @@
 [
  {
-  "id": "90s-love-songs",
-  "title": "90s Love Songs",
-  "color": "#e0245e",
-  "entrants": 32,
-  "regions": [
-   "R&B/Soul",
-   "Pop Rock",
-   "Pop",
-   "Country"
-  ],
-  "v": 2
- },
- {
   "id": "coming-of-age-movies",
   "title": "Coming of Age Movies",
   "color": "#7c3aed",
