@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pop Culture Tournaments</title>
+<meta name="claude:search" content="A pop culture tournament bracket site prototype: a home page of brackets (90s love songs, high school and college movies, sports movies, Pixar movies) and a clickable bracket for each. Visitors pick winners round by round in a full split bracket or one matchup at a time until a champion is crowned, like filling out a March Madness bracket. Bold flat colors with sports-style type.">
+<meta name="description" content="Fill out pop culture brackets: 90s love songs, coming of age movies, sports movies and more. Pick a winner in every matchup until one is left.">
+<meta property="og:title" content="Pop Culture Tournaments">
+<meta property="og:description" content="Fill out the bracket and crown a champion. Pick a winner in every matchup until one is left.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ff4b2b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23ff4b2b'/%3E%3Cpath d='M20 14h24v12a12 12 0 0 1-24 0z' fill='%23ffd23f'/%3E%3Crect x='29' y='37' width='6' height='8' fill='%23fff'/%3E%3Crect x='22' y='45' width='20' height='6' rx='2' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f0f11);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9aa0);--card:light-dark(#f4f3ef,#1b1b1f);--line:light-dark(#d9d6cf,#2f2f35);--acc:#ff4b2b;--sup:#ffd23f;--accink:#ffffff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Archivo Black",Archivo,sans-serif;font-weight:400;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:inherit}
+button:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1600px;margin:0 auto;padding:0 16px}
+.btn{border:2px solid var(--ink);background:none;border-radius:999px;padding:8px 16px;font-weight:700;min-height:44px}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.note{font-size:13px;color:var(--mute);margin:14px 0 0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--acc);color:var(--accink);padding:20px 0 18px;transition:background .2s}
+header .wrap{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px}
+header h1{font-size:clamp(32px,5.5vw,52px)}
+header p{margin:6px 0 0;opacity:.92}
+.back{display:inline-block;font-weight:700;text-decoration:none;margin-bottom:8px;opacity:.95}
+.back:hover{text-decoration:underline}
+[hidden]{display:none!important}
+.prog{font-weight:700;background:var(--sup);color:#111;padding:6px 12px;border-radius:999px;white-space:nowrap}
+</style>
+<header id="hdr">
+  <div class="wrap">
+    <div>
+      <a class="back" id="back" href="#" hidden>&larr; All tournaments</a>
+      <h1 id="title">Pop Culture Tournaments</h1>
+      <p id="sub">Pick a bracket, then pick a winner in every matchup.</p>
+    </div>
+    <div class="prog" id="prog" hidden></div>
+  </div>
+</header>
+
+<style>
+#home{padding:24px 0 48px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:16px}
+.tile{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:220px;padding:22px;border-radius:18px;color:#fff;text-decoration:none;transition:transform .15s}
+.tile:hover{transform:translateY(-3px)}
+.tile h2{font-size:clamp(26px,3vw,34px)}
+.tile .meta{font-weight:600;opacity:.92;margin-top:8px}
+.tile .st{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:700}
+.tile .go{background:#fff;color:#111;border-radius:999px;padding:8px 14px;white-space:nowrap}
+</style>
+<main id="home" class="wrap">
+  <div class="grid" id="grid"><p>Loading tournaments…</p></div>
+</main>
+
+<style>
+#view{display:none}
+.bar{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+.bar .wrap{display:flex;flex-wrap:wrap;gap:10px;align-items:center;padding-block:10px}
+.seg{display:inline-flex;background:var(--card);border-radius:999px;padding:4px}
+.seg button{border:0;background:none;padding:10px 16px;border-radius:999px;font-weight:700;min-height:44px}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.spacer{flex:1}
+.vmain{padding:20px 0 48px}
+.champ{display:none;align-items:center;gap:18px;flex-wrap:wrap;background:var(--sup);color:#111;border-radius:16px;padding:18px 22px;margin-bottom:20px}
+.champ.on{display:flex}
+.champ small{display:block;font-weight:700}
+.champ .big{font-size:clamp(28px,5vw,44px)}
+.champ .bl{margin:4px 0 0;max-width:60ch}
+.cup{width:56px;height:56px;flex:none}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
+.legend span{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600}
+.legend i{width:12px;height:12px;border-radius:4px}
+</style>
+<section id="view">
+  <div class="bar">
+    <div class="wrap">
+      <div class="seg" role="group" aria-label="View">
+        <button id="vB" aria-pressed="true">Full bracket</button>
+        <button id="vM" aria-pressed="false">One at a time</button>
+      </div>
+      <span class="spacer"></span>
+      <button class="btn" id="undo">Undo</button>
+      <button class="btn" id="auto">Auto-fill</button>
+      <button class="btn" id="reset">Reset</button>
+      <button class="btn" id="copy">Share</button>
+    </div>
+  </div>
+  <div class="wrap vmain">
+    <div class="champ" id="champ">
+      <svg class="cup" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h28v14a14 14 0 0 1-28 0z" fill="#ff4b2b"/><path d="M18 12H8v4a10 10 0 0 0 10 10M46 12h10v4a10 10 0 0 1-10 10" fill="none" stroke="#111" stroke-width="4"/><rect x="28" y="36" width="8" height="10" fill="#111"/><rect x="20" y="46" width="24" height="8" rx="2" fill="#111"/></svg>
+      <div><small>Your champion</small><div class="big" id="champName"></div><p class="bl" id="champBlurb"></p></div>
+    </div>
+
+<style>
+.bracket{display:grid;column-gap:28px;overflow-x:auto;padding:0 2px 10px}
+.col{display:flex;flex-direction:column}
+.col h2{font:700 13px Archivo,sans-serif;color:var(--mute);margin:0 0 4px;text-align:center}
+.col .ms{flex:1;display:flex;flex-direction:column}
+.mw{flex:1;display:flex;align-items:center;position:relative;padding:6px 0}
+.L .mw::after,.R .mw::after{content:"";position:absolute;top:50%;width:14px;border-top:2px solid var(--line)}
+.L .mw::after{right:-14px}.R .mw::after{left:-14px}
+.L:not(.solo) .mw::before,.R:not(.solo) .mw::before{content:"";position:absolute}
+.L:not(.solo) .mw::before{right:-14px;border-right:2px solid var(--line)}
+.R:not(.solo) .mw::before{left:-14px;border-left:2px solid var(--line)}
+.col:not(.solo) .mw:nth-child(odd)::before{top:50%;bottom:-1px}
+.col:not(.solo) .mw:nth-child(even)::before{top:-1px;bottom:50%}
+.in{position:absolute;top:50%;width:14px;border-top:2px solid var(--line)}
+.L .in,.in.l{left:-14px}.R .in,.in.r{right:-14px}
+.mw.has::after,.mw.has::before,.in.has{border-color:var(--acc)!important}
+.m{width:100%;background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--line);position:relative;z-index:1}
+.t{display:flex;gap:8px;align-items:center;width:100%;border:0;background:none;text-align:left;padding:7px 9px;min-height:44px;font-size:14px;transition:background .15s}
+.t+.t{border-top:1px solid var(--line)}
+.t:hover:not(:disabled){background:light-dark(#ebe8e0,#26262b)}
+.t:disabled{cursor:default}
+.sd{font-size:12px;font-weight:700;color:var(--mute);width:16px;flex:none;text-align:right}
+.nm{font-weight:600;overflow-wrap:anywhere;line-height:1.2}
+.nm small{display:block;font-weight:400;font-size:12px;color:var(--mute)}
+.t.win{background:var(--acc);color:var(--accink)}
+.t.win .sd,.t.win small{color:var(--accink)}
+.t.lose .nm{opacity:.4;text-decoration:line-through}
+.t.tbd .nm{color:var(--mute);font-weight:400}
+.av{width:24px;height:24px;border-radius:6px;flex:none;display:grid;place-items:center;font:11px "Archivo Black",sans-serif;color:#fff;overflow:hidden}
+.av img{width:100%;height:100%;object-fit:cover}
+.up{font-size:10px;font-weight:700;background:var(--sup);color:#111;border-radius:999px;padding:2px 6px;margin-left:auto;flex:none}
+</style>
+    <section id="bracketView">
+      <div class="legend" id="legend"></div>
+      <div class="bracket" id="bracket"></div>
+    </section>
+
+<style>
+#matchView{display:none}
+.stage{max-width:760px;margin:0 auto;text-align:center}
+.stage .rd{font-weight:700;color:var(--mute)}
+.stage h2{font-size:clamp(28px,5vw,40px);margin:4px 0 20px}
+.duel{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:14px;align-items:stretch}
+.card{border-radius:18px;background:var(--card);padding:26px 16px;min-height:220px;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;border:2px solid var(--line);transition:transform .15s,border-color .15s}
+.card:hover{transform:translateY(-3px);border-color:var(--acc)}
+.card .seed{font-weight:700;color:var(--mute);font-size:14px}
+.card .big{font-size:clamp(22px,4vw,32px);overflow-wrap:anywhere}
+.card .yr{color:var(--mute)}
+.card .av{width:72px;height:72px;border-radius:16px;font-size:24px}
+.card .bl{font-size:15px;max-width:30ch;opacity:.85}
+.card .stats{font-size:13px;color:var(--mute);max-width:32ch}
+.vs{align-self:center;font-family:"Archivo Black";background:var(--sup);color:#111;border-radius:999px;width:52px;height:52px;display:grid;place-items:center}
+.dots{display:flex;justify-content:center;flex-wrap:wrap;gap:6px;margin-top:22px}
+.dots i{width:10px;height:10px;border-radius:50%;background:var(--line)}
+.dots i.d{background:var(--acc)}
+.dots i.c{outline:2px solid var(--ink);outline-offset:2px}
+.done{padding:30px 0}
+@media(max-width:560px){.duel{grid-template-columns:1fr}.vs{justify-self:center}.card{min-height:150px}}
+</style>
+    <section id="matchView">
+      <div class="stage" id="stage"></div>
+    </section>
+    <p class="note" id="vnote"></p>
+  </div>
+</section>
+
+<script>
+{
+const $ = id=>document.getElementById(id);
+const esc = s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ORDERS = {
+  8:[[1,8],[4,5],[3,6],[2,7]],
+  16:[[1,16],[8,9],[5,12],[4,13],[6,11],[3,14],[7,10],[2,15]]
+};
+function order(n){
+  if(ORDERS[n]) return ORDERS[n];
+  let a=[1]; while(a.length<n){const m=a.length*2; a=a.flatMap(s=>[s,m+1-s])}
+  const p=[]; for(let i=0;i<a.length;i+=2)p.push([a[i],a[i+1]]); return p;
+}
+const RHUES=[345,200,275,30,150,60,15,230];
+const cache={};
+let LIST=[], B=null, E=[], R0=[], N=0, NR=0, S=null;
+
+function key(id){const t=LIST.find(x=>x.id===id);return "pct-bracket-"+id+(t&&t.v?"-v"+t.v:"")}
+function load(id){try{return JSON.parse(localStorage.getItem(key(id)))}catch(e){return null}}
+function save(){
+  const c=S.picks[NR-1][0];
+  S.champ=c!=null?E[c].name:null;
+  try{localStorage.setItem(key(B.id),JSON.stringify(S))}catch(e){}
+}
+async function getJSON(u){
+  if(cache[u]) return cache[u];
+  const r=await fetch(u); if(!r.ok) throw new Error(u);
+  return cache[u]=await r.json();
+}
+
+/* ---------- home ---------- */
+function showHome(){
+  B=null;
+  document.title="Pop Culture Tournaments";
+  document.documentElement.style.removeProperty("--acc");
+  $("title").textContent="Pop Culture Tournaments";
+  $("sub").textContent="Pick a bracket, then pick a winner in every matchup.";
+  $("back").hidden=true; $("prog").hidden=true;
+  $("home").style.display="block"; $("view").style.display="none";
+  $("grid").innerHTML=LIST.map(t=>{
+    const s=load(t.id), total=t.entrants-1, done=s?s.picks.flat().filter(x=>x!=null).length:0;
+    const st=s&&s.champ?`Champion: ${esc(s.champ)}`:done?`${done} of ${total} picks`:"Not started";
+    const meta=`${t.entrants} entrants`+(t.regions.length?` · ${t.regions.map(esc).join(", ")}`:"");
+    return `<a class="tile" href="#${esc(t.id)}" style="background:${esc(t.color)}"><div><h2>${esc(t.title)}</h2><div class="meta">${meta}</div></div><div class="st"><span>${st}</span><span class="go">${done?"Continue":"Start"}</span></div></a>`;
+  }).join("");
+}
+
+/* ---------- bracket ---------- */
+function setup(data){
+  B=data; E=[]; R0=[];
+  const multi=data.regions.length>1;
+  data.regions.forEach((rg,k)=>{
+    const base=E.length;
+    rg.entrants.forEach(e=>E.push({...e,region:rg.name,rk:k}));
+    const bySeed=s=>base+rg.entrants.findIndex(e=>e.seed===s);
+    order(rg.entrants.length).forEach(([a,b])=>R0.push(bySeed(a),bySeed(b)));
+  });
+  N=E.length; NR=Math.log2(N);
+  const fresh=()=>Array.from({length:NR},(_,r)=>Array(N>>(r+1)).fill(null));
+  const saved=load(data.id);
+  S={picks:fresh(),hist:[],view:null,champ:null};
+  if(saved&&Array.isArray(saved.picks)&&saved.picks.length===NR){S.picks=saved.picks;S.hist=saved.hist||[];S.view=saved.view}
+  S.fresh=fresh;
+  E.forEach(e=>e.hue=multi?RHUES[e.rk%8]:(e.seed*47)%360);
+  clean();
+}
+function roundName(r){
+  const t=N>>r, m=B.regions.length>1;
+  return ({2:m?"Championship":"Final",4:m?"Final Four":"Semifinals",8:m?"Elite Eight":"Quarterfinals",16:m?"Sweet 16":"Round of 16"})[t]||`Round of ${t}`;
+}
+function teams(r,i){
+  if(r===0) return [R0[2*i],R0[2*i+1]];
+  return [S.picks[r-1][2*i],S.picks[r-1][2*i+1]];
+}
+function clean(){for(let r=1;r<NR;r++)S.picks[r]=S.picks[r].map((p,i)=>teams(r,i).includes(p)?p:null)}
+function pick(r,i,x){
+  const [a,b]=teams(r,i); if(a==null||b==null) return;
+  S.hist.push(JSON.stringify(S.picks)); if(S.hist.length>200)S.hist.shift();
+  S.picks[r][i]=x; clean(); save(); render();
+}
+const count=()=>S.picks.flat().filter(x=>x!=null).length;
+function next(){
+  for(let r=0;r<NR;r++)for(let i=0;i<S.picks[r].length;i++){const[a,b]=teams(r,i);if(a!=null&&b!=null&&S.picks[r][i]==null)return{r,i}}
+  return null;
+}
+const isUpset=(w,a,b)=>w!=null&&a!=null&&b!=null&&E[w].seed>E[w===a?b:a].seed;
+function upsets(){let n=0;for(let r=0;r<NR;r++)S.picks[r].forEach((w,i)=>{const[a,b]=teams(r,i);if(isUpset(w,a,b))n++});return n}
+function av(e){
+  if(e.image) return `<span class="av"><img src="${esc(e.image)}" alt=""></span>`;
+  const ini=e.name.replace(/^(The|A|An) /,"").split(/\s+/).slice(0,2).map(w=>w[0]).join("").toUpperCase();
+  return `<span class="av" style="background:hsl(${e.hue} 68% 42%)">${esc(ini)}</span>`;
+}
+function slot(r,i,x,w,o){
+  if(x==null) return `<button class="t tbd" disabled><span class="sd"></span><span class="nm">To be decided</span></button>`;
+  const e=E[x], cls=w==null?"":(w===x?"win":"lose");
+  const up=w===x&&isUpset(w,x,o)?`<span class="up">Upset</span>`:"";
+  const tip=[e.region,e.stats,e.blurb].filter(Boolean).join(" · ");
+  return `<button class="t ${cls}" data-r="${r}" data-i="${i}" data-x="${x}" aria-pressed="${w===x}" title="${esc(tip)}"><span class="sd">${e.seed}</span>${av(e)}<span class="nm">${esc(e.name)}${e.sub?`<small>${esc(e.sub)}</small>`:""}</span>${up}</button>`;
+}
+function matchHTML(r,i,inc){
+  const w=S.picks[r][i],[a,b]=teams(r,i);
+  return `<div class="mw ${w!=null?"has":""}">${inc}<div class="m">${slot(r,i,a,w,b)}${slot(r,i,b,w,a)}</div></div>`;
+}
+function renderBracket(){
+  const cols=[];
+  for(let r=0;r<NR-1;r++){
+    const half=S.picks[r].length/2, ids=[...Array(half).keys()];
+    cols.push({side:"L",r,ids,solo:half===1});
+  }
+  cols.push({side:"C",r:NR-1,ids:[0]});
+  for(let r=NR-2;r>=0;r--){
+    const half=S.picks[r].length/2, ids=[...Array(half).keys()].map(k=>k+half);
+    cols.push({side:"R",r,ids,solo:half===1});
+  }
+  $("bracket").style.gridTemplateColumns=`repeat(${cols.length},minmax(${N>16?150:170}px,1fr))`;
+  $("bracket").innerHTML=cols.map(c=>`<div class="col ${c.side}${c.solo?" solo":""}"><h2>${roundName(c.r)}</h2><div class="ms">${
+    c.ids.map(i=>{
+      const[a,b]=teams(c.r,i);
+      let inc="";
+      if(c.side==="C") inc=`<i class="in l ${a!=null?"has":""}"></i><i class="in r ${b!=null?"has":""}"></i>`;
+      else if(c.r>0) inc=`<i class="in ${a!=null||b!=null?"has":""}"></i>`;
+      return matchHTML(c.r,i,inc);
+    }).join("")
+  }</div></div>`).join("");
+  const regs=B.regions.filter(r=>r.name);
+  $("legend").innerHTML=regs.length>1?regs.map((rg,k)=>`<span><i style="background:hsl(${RHUES[k%8]} 68% 42%)"></i>${esc(rg.name)}</span>`).join(""):"";
+}
+function renderMatch(){
+  const n=next(), dots=S.picks.flatMap((rd,r)=>rd.map((p,i)=>`<i class="${p!=null?"d":""} ${n&&n.r===r&&n.i===i?"c":""}"></i>`)).join("");
+  if(!n){
+    const c=E[S.picks[NR-1][0]];
+    $("stage").innerHTML=`<div class="done"><div class="rd">Bracket complete</div><h2>${esc(c.name)} wins it all</h2><button class="btn" id="seeB">See full bracket</button></div><div class="dots">${dots}</div>`;
+    $("seeB").onclick=()=>setView("b");
+    return;
+  }
+  const [a,b]=teams(n.r,n.i), ea=E[a], eb=E[b];
+  const where=n.r<Math.log2(N/B.regions.length)&&ea.region?`${esc(ea.region)} · `:"";
+  const card=x=>{const e=E[x];return `<button class="card" data-r="${n.r}" data-i="${n.i}" data-x="${x}">${av(e)}<span class="seed">No. ${e.seed} seed${B.regions.length>1&&n.r>=Math.log2(N/B.regions.length)?` · ${esc(e.region)}`:""}</span><span class="big">${esc(e.name)}</span>${e.sub?`<span class="yr">${esc(e.sub)}</span>`:""}${e.stats?`<span class="stats">${esc(e.stats)}</span>`:""}${e.blurb?`<span class="bl">${esc(e.blurb)}</span>`:""}</button>`};
+  $("stage").innerHTML=`<div class="rd">${where}${roundName(n.r)} · Matchup ${n.i+1} of ${S.picks[n.r].length}</div><h2>Who advances?</h2><div class="duel">${card(a)}<div class="vs">VS</div>${card(b)}</div><div class="dots" aria-label="Progress">${dots}</div>`;
+}
+function render(){
+  const c=count(), u=upsets();
+  $("prog").textContent=`${c} of ${N-1} picks`+(u?` · ${u} upset${u>1?"s":""}`:"");
+  const ch=S.picks[NR-1][0];
+  $("champ").classList.toggle("on",ch!=null);
+  $("champName").textContent=ch!=null?E[ch].name+(E[ch].sub&&!/^\d+$/.test(E[ch].sub)?` (${E[ch].sub})`:""):"";
+  $("champBlurb").textContent=ch!=null?(E[ch].blurb||""):"";
+  $("undo").disabled=!S.hist.length;
+  renderBracket(); renderMatch();
+}
+function setView(v){
+  S.view=v; save();
+  $("bracketView").style.display=v==="b"?"block":"none";
+  $("matchView").style.display=v==="m"?"block":"none";
+  $("vB").setAttribute("aria-pressed",v==="b"); $("vM").setAttribute("aria-pressed",v==="m");
+}
+async function showBracket(id){
+  const t=LIST.find(x=>x.id===id);
+  if(!t){location.hash="";return}
+  let data; try{data=await getJSON(`brackets/${id}.json`)}catch(e){$("grid").innerHTML=`<p>Couldn't load that bracket.</p>`;showHome();return}
+  setup(data);
+  document.title=data.title;
+  document.documentElement.style.setProperty("--acc",data.color);
+  $("title").textContent=data.title;
+  $("sub").textContent=data.regions.length>1?`${N} entrants in ${data.regions.length} regions. Pick a winner in every matchup.`:"Pick a winner in every matchup until one is left.";
+  $("back").hidden=false; $("prog").hidden=false;
+  $("home").style.display="none"; $("view").style.display="block";
+  $("vnote").textContent=(data.sample?"Sample bracket with placeholder seeding. ":"")+(data.regions.some(r=>r.entrants.some(e=>e.stats))?"Seeds are based on critic scores (Rotten Tomatoes, Metacritic), opening-night audience grade (CinemaScore) and inflation-adjusted box office, as listed on Wikipedia in December 2026. ":"")+"Picks save in this browser only.";
+  setView(S.view||(matchMedia("(max-width:700px)").matches?"m":"b"));
+  render(); scrollTo(0,0);
+}
+
+document.addEventListener("click",e=>{
+  if(!B) return;
+  const t=e.target.closest("[data-x]"); if(!t) return;
+  pick(+t.dataset.r,+t.dataset.i,+t.dataset.x);
+});
+$("vB").onclick=()=>setView("b");
+$("vM").onclick=()=>setView("m");
+$("undo").onclick=()=>{if(!S.hist.length)return;S.picks=JSON.parse(S.hist.pop());save();render()};
+$("reset").onclick=()=>{S.hist.push(JSON.stringify(S.picks));S.picks=S.fresh();save();render()};
+$("auto").onclick=()=>{
+  S.hist.push(JSON.stringify(S.picks));
+  let n; while(n=next()){const[a,b]=teams(n.r,n.i);S.picks[n.r][n.i]=Math.random()<.5?a:b}
+  save(); render();
+};
+$("copy").onclick=async()=>{
+  const url=location.href.split("#")[0]+"#"+B.id;
+  const ch=S.picks[NR-1][0], ff=S.picks[NR-3]||[];
+  let text;
+  if(ch!=null){
+    const four=(S.picks[NR-3]||[]).filter(x=>x!=null).map(x=>E[x].name);
+    text=`I picked ${E[ch].name} to win the ${B.title} bracket`+(four.length===4?` (Final Four: ${four.join(", ")})`:"")+`. Think you can do better? Make your picks:`;
+  } else text=`Fill out the ${B.title} bracket with me and crown a champion:`;
+  const btn=$("copy");
+  if(navigator.share){
+    try{await navigator.share({title:B.title,text,url})}catch(err){}
+    return;
+  }
+  try{await navigator.clipboard.writeText(text+" "+url);btn.textContent="Link copied"}catch(err){btn.textContent="Copy blocked"}
+  setTimeout(()=>btn.textContent="Share",1800);
+};
+
+function route(){
+  const id=decodeURIComponent(location.hash.slice(1));
+  if(id) showBracket(id); else showHome();
+}
+addEventListener("hashchange",route);
+getJSON("brackets/list.json").then(l=>{LIST=l;route()}).catch(()=>{$("grid").innerHTML="<p>Couldn't load the tournament list.</p>"});
+}
+</script>
+</body>
+</html>
