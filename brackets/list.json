@@ -1,5 +1,13 @@
 [
  {
+  "id": "video-games",
+  "title": "Greatest Video Games",
+  "color": "#0f9d8a",
+  "entrants": 32,
+  "regions": [],
+  "v": 1
+ },
+ {
   "id": "coming-of-age-movies",
   "title": "Coming of Age Movies",
   "color": "#7c3aed",

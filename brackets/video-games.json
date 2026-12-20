@@ -1,0 +1,206 @@
+{
+ "id": "video-games",
+ "title": "Greatest Video Games",
+ "color": "#0f9d8a",
+ "v": 1,
+ "regions": [
+  {
+   "name": "",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Grand Theft Auto V",
+     "sub": "2013",
+     "stats": "Critic score 97 · 230M copies sold"
+    },
+    {
+     "seed": 2,
+     "name": "Red Dead Redemption 2",
+     "sub": "2018",
+     "stats": "Critic score 97 · 87M copies sold"
+    },
+    {
+     "seed": 3,
+     "name": "The Elder Scrolls V: Skyrim",
+     "sub": "2011",
+     "stats": "Critic score 96 · 65M copies sold"
+    },
+    {
+     "seed": 4,
+     "name": "Minecraft",
+     "sub": "2011",
+     "stats": "Critic score 93 · 400M copies sold"
+    },
+    {
+     "seed": 5,
+     "name": "Elden Ring",
+     "sub": "2022",
+     "stats": "Critic score 96 · 30M copies sold"
+    },
+    {
+     "seed": 6,
+     "name": "The Last of Us",
+     "sub": "2013",
+     "stats": "Critic score 95 · 37M copies sold"
+    },
+    {
+     "seed": 7,
+     "name": "Pac-Man",
+     "sub": "1980",
+     "stats": "43M copies sold"
+    },
+    {
+     "seed": 8,
+     "name": "Mass Effect 2",
+     "sub": "2010",
+     "stats": "Critic score 96"
+    },
+    {
+     "seed": 9,
+     "name": "The Legend of Zelda: Ocarina of Time",
+     "sub": "1998",
+     "stats": "Critic score 99 · 7.6M copies sold"
+    },
+    {
+     "seed": 10,
+     "name": "The Witcher 3: Wild Hunt",
+     "sub": "2015",
+     "stats": "Critic score 93 · 65M copies sold"
+    },
+    {
+     "seed": 11,
+     "name": "Resident Evil 4",
+     "sub": "2005",
+     "stats": "Critic score 96 · 15.2M copies sold"
+    },
+    {
+     "seed": 12,
+     "name": "Half-Life 2",
+     "sub": "2004",
+     "stats": "Critic score 96 · 12M copies sold"
+    },
+    {
+     "seed": 13,
+     "name": "God of War",
+     "sub": "2018",
+     "stats": "Critic score 94 · 23M copies sold"
+    },
+    {
+     "seed": 14,
+     "name": "Call of Duty 4: Modern Warfare",
+     "sub": "2007",
+     "stats": "Critic score 94 · 15.7M copies sold"
+    },
+    {
+     "seed": 15,
+     "name": "GoldenEye 007",
+     "sub": "1997",
+     "stats": "Critic score 96 · 8M copies sold"
+    },
+    {
+     "seed": 16,
+     "name": "Tony Hawk's Pro Skater 2",
+     "sub": "2000",
+     "stats": "Critic score 98 · 5.3M copies sold"
+    },
+    {
+     "seed": 17,
+     "name": "Fortnite",
+     "sub": "2017",
+     "stats": "Critic score 81 · 350M+ players"
+    },
+    {
+     "seed": 18,
+     "name": "Tetris",
+     "sub": "1989",
+     "stats": "Critic score 90 · 35M copies sold"
+    },
+    {
+     "seed": 19,
+     "name": "Super Mario Bros.",
+     "sub": "1985",
+     "stats": "Critic score 86 · 40.24M copies sold"
+    },
+    {
+     "seed": 20,
+     "name": "Halo 3",
+     "sub": "2007",
+     "stats": "Critic score 94 · 14.5M copies sold"
+    },
+    {
+     "seed": 21,
+     "name": "Pokémon Red and Blue",
+     "sub": "1996",
+     "stats": "Critic score 88 · 31M copies sold"
+    },
+    {
+     "seed": 22,
+     "name": "Final Fantasy VII",
+     "sub": "1997",
+     "stats": "Critic score 92 · 15.3M copies sold"
+    },
+    {
+     "seed": 23,
+     "name": "Metal Gear Solid",
+     "sub": "1998",
+     "stats": "Critic score 94 · 7M copies sold"
+    },
+    {
+     "seed": 24,
+     "name": "Mortal Kombat II",
+     "sub": "1993",
+     "stats": "Critic score 86"
+    },
+    {
+     "seed": 25,
+     "name": "Portal 2",
+     "sub": "2011",
+     "stats": "Critic score 95 · 4M copies sold"
+    },
+    {
+     "seed": 26,
+     "name": "Sonic the Hedgehog 2",
+     "sub": "1992",
+     "stats": "6M copies sold"
+    },
+    {
+     "seed": 27,
+     "name": "NBA Jam",
+     "sub": "1993",
+     "stats": "6M copies sold"
+    },
+    {
+     "seed": 28,
+     "name": "Street Fighter II",
+     "sub": "1991",
+     "stats": "Critic score 82 · 15.5M copies sold"
+    },
+    {
+     "seed": 29,
+     "name": "Super Smash Bros. Melee",
+     "sub": "2001",
+     "stats": "Critic score 92 · 7M copies sold"
+    },
+    {
+     "seed": 30,
+     "name": "Doom",
+     "sub": "1993",
+     "stats": "3.5M copies sold"
+    },
+    {
+     "seed": 31,
+     "name": "Mario Kart 64",
+     "sub": "1996",
+     "stats": "Critic score 83 · 9.87M copies sold"
+    },
+    {
+     "seed": 32,
+     "name": "Need for Speed: Underground 2",
+     "sub": "2004",
+     "stats": "Critic score 82 · 11M copies sold"
+    }
+   ]
+  }
+ ],
+ "note": "Seeds are based on critic scores (Metacritic, or GameRankings for older games) and copies sold, as listed on Wikipedia in December 2026. Games missing one of those numbers were given a middle value for it."
+}

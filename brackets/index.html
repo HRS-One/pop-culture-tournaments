@@ -102,7 +102,7 @@ header p{margin:6px 0 0;opacity:.92}
   <div class="wrap vmain">
     <div class="champ" id="champ">
       <svg class="cup" viewBox="0 0 64 64" aria-hidden="true"><path d="M18 8h28v14a14 14 0 0 1-28 0z" fill="#ff4b2b"/><path d="M18 12H8v4a10 10 0 0 0 10 10M46 12h10v4a10 10 0 0 1-10 10" fill="none" stroke="#111" stroke-width="4"/><rect x="28" y="36" width="8" height="10" fill="#111"/><rect x="20" y="46" width="24" height="8" rx="2" fill="#111"/></svg>
-      <div><small>Your champion</small><div class="big" id="champName"></div><p class="bl" id="champBlurb"></p></div>
+      <div><small>Your champion</small><div class="big" id="champName"></div><p class="bl" id="champBlurb"></p><p class="bl" id="champComm"></p></div>
     </div>
 
 <style>
@@ -135,7 +135,9 @@ header p{margin:6px 0 0;opacity:.92}
 .t.tbd .nm{color:var(--mute);font-weight:400}
 .av{width:24px;height:24px;border-radius:6px;flex:none;display:grid;place-items:center;font:11px "Archivo Black",sans-serif;color:#fff;overflow:hidden}
 .av img{width:100%;height:100%;object-fit:cover}
-.up{font-size:10px;font-weight:700;background:var(--sup);color:#111;border-radius:999px;padding:2px 6px;margin-left:auto;flex:none}
+.up{font-size:10px;font-weight:700;background:var(--sup);color:#111;border-radius:999px;padding:2px 6px;flex:none}
+.tail{margin-left:auto;display:flex;gap:6px;align-items:center;flex:none}
+.pc{font-size:11px;font-weight:700;opacity:.75}
 </style>
     <section id="bracketView">
       <div class="legend" id="legend"></div>
@@ -167,6 +169,20 @@ header p{margin:6px 0 0;opacity:.92}
     <section id="matchView">
       <div class="stage" id="stage"></div>
     </section>
+
+<style>
+.comm{margin-top:28px;border-top:1px solid var(--line);padding-top:20px;max-width:760px}
+.comm[hidden]{display:none}
+.comm h2{font-size:clamp(22px,3vw,28px);margin-bottom:4px}
+.comm .lede{color:var(--mute);margin:0 0 14px}
+.crow{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.2em;gap:10px;align-items:center;margin:8px 0}
+.crow .nm{font-weight:600;font-size:15px}
+.crow .bar{height:12px;border-radius:6px;background:var(--card);overflow:hidden}
+.crow .bar i{display:block;height:100%;background:var(--acc)}
+.crow .v{font-weight:700;text-align:right}
+.crow.me .nm::after{content:" · your pick";font-weight:400;color:var(--mute);font-size:13px}
+</style>
+    <section class="comm" id="comm" hidden></section>
     <p class="note" id="vnote"></p>
   </div>
 </section>
@@ -194,6 +210,56 @@ function save(){
   const c=S.picks[NR-1][0];
   S.champ=c!=null?E[c].name:null;
   try{localStorage.setItem(key(B.id),JSON.stringify(S))}catch(e){}
+  if(c!=null){clearTimeout(sendT);sendT=setTimeout(sendPicks,700)}
+}
+
+/* ---------- community results ---------- */
+let RES=null, API=false, sendT=null;
+const SESSION_UID=(Math.random().toString(36).slice(2)+Date.now().toString(36)).replace(/[^a-z0-9]/g,"");
+function uid(){
+  try{
+    let u=localStorage.getItem("pct-uid");
+    if(!u){u=(self.crypto&&crypto.randomUUID?crypto.randomUUID():SESSION_UID).replace(/[^a-z0-9]/gi,"").toLowerCase().slice(0,32);localStorage.setItem("pct-uid",u)}
+    return u;
+  }catch(e){return SESSION_UID}
+}
+function bkey(id){const t=LIST.find(x=>x.id===id);return id+(t&&t.v?"-v"+t.v:"")}
+const complete=()=>S&&S.picks[NR-1][0]!=null;
+const showPct=()=>API&&RES&&RES.n>0&&complete();
+function pct(r,x){const c=(RES.adv[r]&&RES.adv[r][x])||0;return Math.round(100*c/RES.n)}
+async function loadResults(id){
+  try{
+    const r=await fetch(`/api/picks?b=${encodeURIComponent(bkey(id))}`,{cache:"no-store"});
+    if(!r.ok||!/json/.test(r.headers.get("content-type")||"")) throw 0;
+    const d=await r.json(); if(typeof d.n!=="number") throw 0;
+    if(B&&B.id===id){RES=d;API=true;render()}
+  }catch(e){API=false}
+}
+async function sendPicks(){
+  if(!B||!complete()) return;
+  const id=B.id;
+  try{
+    const r=await fetch("/api/picks",{method:"POST",headers:{"content-type":"application/json"},body:JSON.stringify({b:bkey(id),uid:uid(),picks:S.picks})});
+    if(!r.ok) return;
+    const d=await r.json();
+    if(B&&B.id===id&&typeof d.n==="number"){RES=d;API=true;render()}
+  }catch(e){}
+}
+function renderComm(){
+  const el=$("comm");
+  if(!API||!RES){el.hidden=true;$("champComm").textContent="";return}
+  el.hidden=false;
+  const n=RES.n, ch=S.picks[NR-1][0];
+  if(!complete()){
+    $("champComm").textContent="";
+    el.innerHTML=`<h2>Community results</h2><p class="lede">${n?`${n} bracket${n>1?"s":""} filled out so far. `:""}Finish your bracket to see how everyone else picked.</p>`;
+    return;
+  }
+  const p=n?pct(NR-1,ch):0;
+  $("champComm").textContent=!n?"":(n===1&&p===100?"You're the first to finish this bracket.":`${p}% of ${n} brackets picked ${E[ch].name} too.`);
+  const top=Object.entries(RES.adv[NR-1]||{}).map(([x,c])=>[+x,c]).filter(([x])=>E[x]).sort((a,b)=>b[1]-a[1]).slice(0,5);
+  el.innerHTML=`<h2>Most picked champions</h2><p class="lede">From ${n} finished bracket${n>1?"s":""}. Percentages in the bracket show how many people picked that winner in each round.</p>${
+    top.map(([x,c])=>{const v=Math.round(100*c/n);return `<div class="crow ${x===ch?"me":""}"><span class="nm">${esc(E[x].name)}</span><span class="bar"><i style="width:${v}%"></i></span><span class="v">${v}%</span></div>`}).join("")}`;
 }
 async function getJSON(u){
   if(cache[u]) return cache[u];
@@ -267,8 +333,9 @@ function slot(r,i,x,w,o){
   if(x==null) return `<button class="t tbd" disabled><span class="sd"></span><span class="nm">To be decided</span></button>`;
   const e=E[x], cls=w==null?"":(w===x?"win":"lose");
   const up=w===x&&isUpset(w,x,o)?`<span class="up">Upset</span>`:"";
+  const pc=showPct()?`<span class="pc">${pct(r,x)}%</span>`:"";
   const tip=[e.region,e.stats,e.blurb].filter(Boolean).join(" · ");
-  return `<button class="t ${cls}" data-r="${r}" data-i="${i}" data-x="${x}" aria-pressed="${w===x}" title="${esc(tip)}"><span class="sd">${e.seed}</span>${av(e)}<span class="nm">${esc(e.name)}${e.sub?`<small>${esc(e.sub)}</small>`:""}</span>${up}</button>`;
+  return `<button class="t ${cls}" data-r="${r}" data-i="${i}" data-x="${x}" aria-pressed="${w===x}" title="${esc(tip)}"><span class="sd">${e.seed}</span>${av(e)}<span class="nm">${esc(e.name)}${e.sub?`<small>${esc(e.sub)}</small>`:""}</span>${up||pc?`<span class="tail">${up}${pc}</span>`:""}</button>`;
 }
 function matchHTML(r,i,inc){
   const w=S.picks[r][i],[a,b]=teams(r,i);
@@ -319,7 +386,7 @@ function render(){
   $("champName").textContent=ch!=null?E[ch].name+(E[ch].sub&&!/^\d+$/.test(E[ch].sub)?` (${E[ch].sub})`:""):"";
   $("champBlurb").textContent=ch!=null?(E[ch].blurb||""):"";
   $("undo").disabled=!S.hist.length;
-  renderBracket(); renderMatch();
+  renderBracket(); renderMatch(); renderComm();
 }
 function setView(v){
   S.view=v; save();
@@ -332,13 +399,14 @@ async function showBracket(id){
   if(!t){location.hash="";return}
   let data; try{data=await getJSON(`brackets/${id}.json`)}catch(e){$("grid").innerHTML=`<p>Couldn't load that bracket.</p>`;showHome();return}
   setup(data);
+  RES=null; API=false; loadResults(id);
   document.title=data.title;
   document.documentElement.style.setProperty("--acc",data.color);
   $("title").textContent=data.title;
   $("sub").textContent=data.regions.length>1?`${N} entrants in ${data.regions.length} regions. Pick a winner in every matchup.`:"Pick a winner in every matchup until one is left.";
   $("back").hidden=false; $("prog").hidden=false;
   $("home").style.display="none"; $("view").style.display="block";
-  $("vnote").textContent=(data.sample?"Sample bracket with placeholder seeding. ":"")+(data.regions.some(r=>r.entrants.some(e=>e.stats))?"Seeds are based on critic scores (Rotten Tomatoes, Metacritic), opening-night audience grade (CinemaScore) and inflation-adjusted box office, as listed on Wikipedia in December 2026. ":"")+"Picks save in this browser only.";
+  $("vnote").textContent=(data.sample?"Sample bracket with placeholder seeding. ":"")+(data.note?data.note+" ":data.regions.some(r=>r.entrants.some(e=>e.stats))?"Seeds are based on critic scores (Rotten Tomatoes, Metacritic), opening-night audience grade (CinemaScore) and inflation-adjusted box office, as listed on Wikipedia in December 2026. ":"")+"Picks save in this browser only.";
   setView(S.view||(matchMedia("(max-width:700px)").matches?"m":"b"));
   render(); scrollTo(0,0);
 }
