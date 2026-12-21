@@ -1,5 +1,18 @@
 [
  {
+  "id": "sports-moments",
+  "title": "Most Memorable Sports Moments",
+  "color": "#c2410c",
+  "entrants": 32,
+  "regions": [
+   "Football",
+   "Basketball",
+   "Baseball",
+   "Everything Else"
+  ],
+  "v": 1
+ },
+ {
   "id": "video-games",
   "title": "Greatest Video Games",
   "color": "#0f9d8a",

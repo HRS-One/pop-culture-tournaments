@@ -1,0 +1,221 @@
+{
+ "id": "sports-moments",
+ "title": "Most Memorable Sports Moments",
+ "color": "#c2410c",
+ "v": 1,
+ "note": "Seeds are hand-picked based on how famous and significant each moment is.",
+ "regions": [
+  {
+   "name": "Football",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "The Catch",
+     "sub": "1982",
+     "blurb": "Joe Montana finds Dwight Clark in the back of the end zone to beat Dallas in the NFC Championship."
+    },
+    {
+     "seed": 2,
+     "name": "The Immaculate Reception",
+     "sub": "1972",
+     "blurb": "Franco Harris scoops a deflected pass just above the turf and runs it in to beat Oakland in the playoffs."
+    },
+    {
+     "seed": 3,
+     "name": "The Music City Miracle",
+     "sub": "2000",
+     "blurb": "Frank Wycheck's lateral to Kevin Dyson on a kickoff return beats the Bills in the final seconds."
+    },
+    {
+     "seed": 4,
+     "name": "The Helmet Catch",
+     "sub": "2008",
+     "blurb": "David Tyree pins Eli Manning's pass to his helmet, setting up the Giants' Super Bowl upset of the undefeated Patriots."
+    },
+    {
+     "seed": 5,
+     "name": "The Kick Six",
+     "sub": "2013",
+     "blurb": "Chris Davis returns a missed field goal 109 yards as time expires to beat No. 1 Alabama."
+    },
+    {
+     "seed": 6,
+     "name": "The Philly Special",
+     "sub": "2018",
+     "blurb": "Nick Foles catches a trick-play touchdown on fourth down in the Eagles' Super Bowl win over the Patriots."
+    },
+    {
+     "seed": 7,
+     "name": "Boise State's Statue of Liberty",
+     "sub": "2007",
+     "blurb": "Boise State stuns Oklahoma in the Fiesta Bowl with a trick-play two-point conversion in overtime."
+    },
+    {
+     "seed": 8,
+     "name": "The Minneapolis Miracle",
+     "sub": "2018",
+     "blurb": "Stefon Diggs' 61-yard walk-off touchdown beats the Saints in the playoffs."
+    }
+   ]
+  },
+  {
+   "name": "Basketball",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Jordan's Last Shot",
+     "sub": "1998",
+     "blurb": "Michael Jordan's steal and jumper over Bryon Russell win Game 6 and the Bulls' sixth title."
+    },
+    {
+     "seed": 2,
+     "name": "Laettner's Buzzer-Beater",
+     "sub": "1992",
+     "blurb": "Christian Laettner catches a full-court pass and hits the turnaround jumper to beat Kentucky in overtime."
+    },
+    {
+     "seed": 3,
+     "name": "Jordan's \"The Shot\"",
+     "sub": "1989",
+     "blurb": "Jordan hangs in the air over Craig Ehlo and hits at the buzzer to eliminate Cleveland."
+    },
+    {
+     "seed": 4,
+     "name": "Ray Allen's Corner Three",
+     "sub": "2013",
+     "blurb": "His corner three with seconds left in Game 6 forces overtime and saves the Heat's season."
+    },
+    {
+     "seed": 5,
+     "name": "LeBron's Block",
+     "sub": "2016",
+     "blurb": "LeBron's chase-down block on Andre Iguodala in Game 7 helps Cleveland finish a comeback from down 3–1."
+    },
+    {
+     "seed": 6,
+     "name": "Kris Jenkins' Title Winner",
+     "sub": "2016",
+     "blurb": "His buzzer-beating three wins Villanova the national championship over North Carolina."
+    },
+    {
+     "seed": 7,
+     "name": "NC State's Title Dunk",
+     "sub": "1983",
+     "blurb": "Lorenzo Charles dunks a missed shot at the buzzer to beat Houston, and Jim Valvano runs the court."
+    },
+    {
+     "seed": 8,
+     "name": "Kawhi's Four-Bounce Shot",
+     "sub": "2019",
+     "blurb": "Kawhi Leonard's Game 7 buzzer-beater bounces four times on the rim before dropping to beat the 76ers."
+    }
+   ]
+  },
+  {
+   "name": "Baseball",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "Kirk Gibson's Home Run",
+     "sub": "1988",
+     "blurb": "Barely able to walk, Gibson pinch-hits and homers off Dennis Eckersley to win Game 1 of the World Series."
+    },
+    {
+     "seed": 2,
+     "name": "The 2004 Red Sox Comeback",
+     "sub": "2004",
+     "blurb": "Down 3–0 to the Yankees, Dave Roberts' stolen base sparks the first comeback from 3–0 in baseball postseason history."
+    },
+    {
+     "seed": 3,
+     "name": "The Cubs End the Drought",
+     "sub": "2016",
+     "blurb": "The Cubs win Game 7 in extra innings to end a 108-year championship drought."
+    },
+    {
+     "seed": 4,
+     "name": "Joe Carter's Walk-Off",
+     "sub": "1993",
+     "blurb": "His three-run homer in Game 6 wins the World Series for Toronto."
+    },
+    {
+     "seed": 5,
+     "name": "The Ball Through Buckner's Legs",
+     "sub": "1986",
+     "blurb": "Mookie Wilson's grounder rolls through Bill Buckner's legs in Game 6, and the Mets go on to win the Series."
+    },
+    {
+     "seed": 6,
+     "name": "Carlton Fisk Waves It Fair",
+     "sub": "1975",
+     "blurb": "Fisk waves his 12th-inning drive fair off the foul pole to win Game 6 of the World Series."
+    },
+    {
+     "seed": 7,
+     "name": "Jeter's Flip",
+     "sub": "2001",
+     "blurb": "Derek Jeter cuts off an errant throw and flips it home to tag out Jeremy Giambi in the playoffs."
+    },
+    {
+     "seed": 8,
+     "name": "The Bartman Ball",
+     "sub": "2003",
+     "blurb": "A fan reaches for a foul ball in Game 6 of the NLCS, and the Cubs' lead collapses five outs from the World Series."
+    }
+   ]
+  },
+  {
+   "name": "Everything Else",
+   "entrants": [
+    {
+     "seed": 1,
+     "name": "The Miracle on Ice",
+     "sub": "1980",
+     "blurb": "A team of U.S. college players beats the mighty Soviet Union at the Lake Placid Olympics."
+    },
+    {
+     "seed": 2,
+     "name": "The Rumble in the Jungle",
+     "sub": "1974",
+     "blurb": "Muhammad Ali's rope-a-dope wears down George Foreman before an eighth-round knockout in Zaire."
+    },
+    {
+     "seed": 3,
+     "name": "Tiger Wins the 2019 Masters",
+     "sub": "2019",
+     "blurb": "After years of injuries and surgeries, Tiger Woods wins his fifth green jacket."
+    },
+    {
+     "seed": 4,
+     "name": "Buster Douglas Knocks Out Tyson",
+     "sub": "1990",
+     "blurb": "A 42-to-1 underdog knocks out the undefeated heavyweight champion in Tokyo."
+    },
+    {
+     "seed": 5,
+     "name": "Kerri Strug's Vault",
+     "sub": "1996",
+     "blurb": "She vaults on an injured ankle to help clinch the U.S. women's team gymnastics gold in Atlanta."
+    },
+    {
+     "seed": 6,
+     "name": "Secretariat's Belmont",
+     "sub": "1973",
+     "blurb": "Secretariat wins the Belmont by 31 lengths to take the Triple Crown."
+    },
+    {
+     "seed": 7,
+     "name": "Brandi Chastain's Penalty",
+     "sub": "1999",
+     "blurb": "Her penalty kick wins the Women's World Cup final for the U.S. at the Rose Bowl."
+    },
+    {
+     "seed": 8,
+     "name": "Tiger's Chip-In",
+     "sub": "2005",
+     "blurb": "At the 16th hole of the Masters, his chip hangs on the lip, logo showing, then drops on the way to his fourth green jacket."
+    }
+   ]
+  }
+ ]
+}
